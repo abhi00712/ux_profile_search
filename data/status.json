@@ -1,6 +1,6 @@
 {
   "ok": false,
-  "ran_at": "2026-12-23T13:01+05:30",
+  "ran_at": "2026-12-24T13:07+05:30",
   "error": "RAPIDAPI_KEY secret is not set",
   "warning": null,
   "credits_left": null,
